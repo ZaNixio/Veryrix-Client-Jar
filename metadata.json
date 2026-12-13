@@ -1,0 +1,6 @@
+{
+  "name": "Veiryx Client",
+  "description": "Client-side Minecraft 26.2 utility, exploration, and discovery suite featuring an advanced Finder system, World Explorer, Combat & Movement telemetry, Inventory automation, and customizable HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
