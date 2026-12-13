@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "veiryx",
+  "version": "${version}",
+  "name": "Veiryx / ZaNixio Client",
+  "description": "Premium Minecraft Utility & Cheat Client for Fabric",
+  "authors": [
+    "ZaNixio Team"
+  ],
+  "contact": {
+    "homepage": "https://zanixio.dev",
+    "sources": "https://github.com/zanixio/client"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.zanixio.client.ZaNixioClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=17"
+  }
+}
